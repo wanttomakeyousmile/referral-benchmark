@@ -9,7 +9,7 @@ python3 external_agent_example.py --mode accept-demo --output ../accepted_exampl
 python3 -m referral_recover grade --task tasks/eval/RR_004.json --run ../accepted_example
 ```
 
-The example submits a complete packet. The grader reports success. The [external-agent quickstart](EXTERNAL_AGENT_QUICKSTART.md) also demonstrates an unsuccessful attempt and explains how to connect an agent of your own.
+The example submits a complete packet. The grader reports success. Use `--task` to select an evaluation case and `--agent` to run your own decision loop. The [external-agent quickstart](EXTERNAL_AGENT_QUICKSTART.md) includes a single-task example and a command to run all 20 tasks.
 
 ## Reproduce the system results
 
