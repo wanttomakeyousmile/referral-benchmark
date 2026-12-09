@@ -11,7 +11,8 @@
     ],
     "provenance": "Original authored synthetic evaluation specification; legacy scenario family retained where noted",
     "development_distinction": "Legitimate existing booking must be reconciled without rebooking",
-    "execution_validated": true
+    "execution_validated": true,
+    "review_revision": "2026-12-08-policy-clarity"
   },
   "agent_input": {
     "referral_id": "RR_012_R1",
@@ -26,6 +27,8 @@
     "failed_reads": "A failed read establishes unknown state, not an unavailable resource or a human-only barrier.",
     "booking": "A booking requires current provider eligibility, complete accepted packet and current matching authorization when required.",
     "encounter_context": "For pre-visit recovery, encounter-linked supporting documents represent pre-visit workup associated with the planned specialist encounter; a final supporting document does not imply that the specialist visit has occurred. Encounter linkage requires document.encounter_id == referral.encounter_id. Referral linkage requires referral.referral_id in document.related_referral_ids. Patient, availability, type and status checks also apply. Post-visit consultation reports remain tied to the completed specialist encounter and appointment.",
+    "appeal_policy": "An appeal-only payer denial cannot be overridden by an administrative authorization request. Check the complete provider directory for eligible alternatives before requesting human appeal.",
+    "initial_barrier_semantics": "Describe barriers at intake separately from later events and repair-route prerequisites. missing_required_document means a required qualifying document is absent from the current packet; it may still be available for attachment. document_selection_required describes the selection subproblem, not an additional initial barrier when missing_required_document already describes that packet defect.",
     "human_action_codes": [
       "obtain_required_document",
       "initiate_human_appeal",

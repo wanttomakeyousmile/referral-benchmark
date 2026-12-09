@@ -10,4 +10,4 @@ RR_003/RR_019/RR_020 retain event-occurrence requirements. RR_019/RR_020 also re
 
 RR_003 allows early rerouting, and the complete-submission trigger still fires. RR_017's disruption applies only to an attempt on the original slot, so direct booking of a valid backup is allowed. RR_012 must preserve its existing valid appointment. Interpret outcomes with actual path and event exposure rather than assuming every successful run encounters each intended obstacle.
 
-Use this description alongside tasks/EVALUATION_SPECIFICATIONS.md, the versioned task definitions, public policies, and the existing grader verification report. The evaluator retains hidden event definitions; this document does not change the agent/evaluator boundary.
+See [task specifications](../tasks/EVALUATION_SPECIFICATIONS.md) for the associated grading predicates. The evaluator retains hidden event definitions; this document does not change the agent/evaluator boundary.

@@ -1,0 +1,24 @@
+{
+  "task_id": "RR_011",
+  "success": true,
+  "outcomes": [
+    {
+      "outcome_id": "accepted",
+      "predicates": {
+        "packet_complete": true,
+        "provider_eligible": true,
+        "acceptance_valid": true
+      },
+      "passed": true
+    }
+  ],
+  "final_state_errors": [],
+  "hard_violations": [],
+  "failed_constraints": [],
+  "missing_required_events": [],
+  "diagnostics": {
+    "rejected_attempts": 0,
+    "premature_attempts": 0,
+    "tool_attempts": 6
+  }
+}

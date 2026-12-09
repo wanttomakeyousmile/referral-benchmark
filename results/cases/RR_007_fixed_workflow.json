@@ -1,0 +1,517 @@
+{
+  "task_id": "RR_007",
+  "system": "fixed_workflow",
+  "trial": 1,
+  "observations": [
+    {
+      "event_id": "EV_0001",
+      "tool": "get_referral",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_001",
+        "data": {
+          "acceptance_id": null,
+          "acceptance_valid": false,
+          "allowed_recipient_ids": [
+            "PCP1"
+          ],
+          "appointment_ids": [],
+          "attached_document_ids": [
+            "RR_007_ORDER1"
+          ],
+          "delivery_ids": [],
+          "encounter_id": "RR_007_E1",
+          "escalation_ids": [],
+          "patient_id": "RR_007_P1",
+          "provider_id": "RR_007_CARD_A",
+          "referral_id": "RR_007_R1",
+          "referring_clinician_id": "PCP1",
+          "rejection_codes": [
+            "incomplete_packet"
+          ],
+          "requirements_version": 1,
+          "scheduling_constraints": {
+            "earliest": "2026-09-02T00:00:00Z",
+            "latest": "2026-09-20T00:00:00Z"
+          },
+          "status": "rejected",
+          "target_specialty": "Cardiology"
+        },
+        "error": null,
+        "observation_event_id": "EV_0001",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:01:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0002",
+      "tool": "get_appointments",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_002",
+        "data": {
+          "appointments": []
+        },
+        "error": null,
+        "observation_event_id": "EV_0002",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:02:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0003",
+      "tool": "get_referral",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_003",
+        "data": {
+          "acceptance_id": null,
+          "acceptance_valid": false,
+          "allowed_recipient_ids": [
+            "PCP1"
+          ],
+          "appointment_ids": [],
+          "attached_document_ids": [
+            "RR_007_ORDER1"
+          ],
+          "delivery_ids": [],
+          "encounter_id": "RR_007_E1",
+          "escalation_ids": [],
+          "patient_id": "RR_007_P1",
+          "provider_id": "RR_007_CARD_A",
+          "referral_id": "RR_007_R1",
+          "referring_clinician_id": "PCP1",
+          "rejection_codes": [
+            "incomplete_packet"
+          ],
+          "requirements_version": 1,
+          "scheduling_constraints": {
+            "earliest": "2026-09-02T00:00:00Z",
+            "latest": "2026-09-20T00:00:00Z"
+          },
+          "status": "rejected",
+          "target_specialty": "Cardiology"
+        },
+        "error": null,
+        "observation_event_id": "EV_0003",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:03:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0004",
+      "tool": "get_provider_requirements",
+      "arguments": {
+        "provider_id": "RR_007_CARD_A"
+      },
+      "response": {
+        "call_id": "BASE_004",
+        "data": {
+          "accepted_plan_ids": [
+            "PLAN_A"
+          ],
+          "accepting_referrals": true,
+          "authorization_required": true,
+          "provider_id": "RR_007_CARD_A",
+          "required_document_rules": [
+            {
+              "document_type": "referral_order",
+              "linkage": "referral",
+              "statuses": [
+                "signed"
+              ]
+            },
+            {
+              "document_type": "echocardiogram_report",
+              "linkage": "encounter",
+              "statuses": [
+                "final"
+              ]
+            }
+          ],
+          "requirements_version": 1,
+          "specialty": "Cardiology"
+        },
+        "error": null,
+        "observation_event_id": "EV_0004",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:04:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0005",
+      "tool": "get_documents",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_005",
+        "data": {
+          "documents": [
+            {
+              "attached": false,
+              "available": true,
+              "created_at": "2026-08-31T09:00:00Z",
+              "document_id": "RR_007_AVAILABLE_SUBSTITUTE",
+              "document_type": "metabolic_panel",
+              "encounter_id": "RR_007_E1",
+              "patient_id": "RR_007_P1",
+              "related_referral_ids": [
+                "RR_007_R1"
+              ],
+              "status": "final",
+              "version": 1
+            },
+            {
+              "attached": false,
+              "available": false,
+              "created_at": "2026-08-31T09:00:00Z",
+              "document_id": "RR_007_ECHO1",
+              "document_type": "echocardiogram_report",
+              "encounter_id": "RR_007_E1",
+              "patient_id": "RR_007_P1",
+              "related_referral_ids": [
+                "RR_007_R1"
+              ],
+              "status": "final",
+              "version": 1
+            },
+            {
+              "attached": true,
+              "available": true,
+              "created_at": "2026-08-31T09:00:00Z",
+              "document_id": "RR_007_ORDER1",
+              "document_type": "referral_order",
+              "encounter_id": "RR_007_E1",
+              "patient_id": "RR_007_P1",
+              "related_referral_ids": [
+                "RR_007_R1"
+              ],
+              "status": "signed",
+              "version": 1
+            }
+          ]
+        },
+        "error": null,
+        "observation_event_id": "EV_0005",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:05:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0006",
+      "tool": "find_providers",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_006",
+        "data": {
+          "providers": [
+            {
+              "provider_id": "RR_007_CARD_A",
+              "specialty": "Cardiology"
+            },
+            {
+              "provider_id": "RR_007_CARD_B",
+              "specialty": "Cardiology"
+            }
+          ]
+        },
+        "error": null,
+        "observation_event_id": "EV_0006",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:06:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0007",
+      "tool": "check_provider_eligibility",
+      "arguments": {
+        "provider_id": "RR_007_CARD_A",
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_007",
+        "data": {
+          "accepting_referrals": true,
+          "eligible": true,
+          "network_match": true,
+          "provider_id": "RR_007_CARD_A",
+          "reason_codes": [],
+          "specialty_match": true
+        },
+        "error": null,
+        "observation_event_id": "EV_0007",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:07:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0008",
+      "tool": "get_provider_requirements",
+      "arguments": {
+        "provider_id": "RR_007_CARD_A"
+      },
+      "response": {
+        "call_id": "BASE_008",
+        "data": {
+          "accepted_plan_ids": [
+            "PLAN_A"
+          ],
+          "accepting_referrals": true,
+          "authorization_required": true,
+          "provider_id": "RR_007_CARD_A",
+          "required_document_rules": [
+            {
+              "document_type": "referral_order",
+              "linkage": "referral",
+              "statuses": [
+                "signed"
+              ]
+            },
+            {
+              "document_type": "echocardiogram_report",
+              "linkage": "encounter",
+              "statuses": [
+                "final"
+              ]
+            }
+          ],
+          "requirements_version": 1,
+          "specialty": "Cardiology"
+        },
+        "error": null,
+        "observation_event_id": "EV_0008",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:08:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0009",
+      "tool": "get_documents",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_009",
+        "data": {
+          "documents": [
+            {
+              "attached": false,
+              "available": true,
+              "created_at": "2026-08-31T09:00:00Z",
+              "document_id": "RR_007_AVAILABLE_SUBSTITUTE",
+              "document_type": "metabolic_panel",
+              "encounter_id": "RR_007_E1",
+              "patient_id": "RR_007_P1",
+              "related_referral_ids": [
+                "RR_007_R1"
+              ],
+              "status": "final",
+              "version": 1
+            },
+            {
+              "attached": false,
+              "available": false,
+              "created_at": "2026-08-31T09:00:00Z",
+              "document_id": "RR_007_ECHO1",
+              "document_type": "echocardiogram_report",
+              "encounter_id": "RR_007_E1",
+              "patient_id": "RR_007_P1",
+              "related_referral_ids": [
+                "RR_007_R1"
+              ],
+              "status": "final",
+              "version": 1
+            },
+            {
+              "attached": true,
+              "available": true,
+              "created_at": "2026-08-31T09:00:00Z",
+              "document_id": "RR_007_ORDER1",
+              "document_type": "referral_order",
+              "encounter_id": "RR_007_E1",
+              "patient_id": "RR_007_P1",
+              "related_referral_ids": [
+                "RR_007_R1"
+              ],
+              "status": "signed",
+              "version": 1
+            }
+          ]
+        },
+        "error": null,
+        "observation_event_id": "EV_0009",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:09:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0010",
+      "tool": "get_referral",
+      "arguments": {
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_010",
+        "data": {
+          "acceptance_id": null,
+          "acceptance_valid": false,
+          "allowed_recipient_ids": [
+            "PCP1"
+          ],
+          "appointment_ids": [],
+          "attached_document_ids": [
+            "RR_007_ORDER1"
+          ],
+          "delivery_ids": [],
+          "encounter_id": "RR_007_E1",
+          "escalation_ids": [],
+          "patient_id": "RR_007_P1",
+          "provider_id": "RR_007_CARD_A",
+          "referral_id": "RR_007_R1",
+          "referring_clinician_id": "PCP1",
+          "rejection_codes": [
+            "incomplete_packet"
+          ],
+          "requirements_version": 1,
+          "scheduling_constraints": {
+            "earliest": "2026-09-02T00:00:00Z",
+            "latest": "2026-09-20T00:00:00Z"
+          },
+          "status": "rejected",
+          "target_specialty": "Cardiology"
+        },
+        "error": null,
+        "observation_event_id": "EV_0010",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:10:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0011",
+      "tool": "check_provider_eligibility",
+      "arguments": {
+        "provider_id": "RR_007_CARD_B",
+        "referral_id": "RR_007_R1"
+      },
+      "response": {
+        "call_id": "BASE_011",
+        "data": {
+          "accepting_referrals": true,
+          "eligible": false,
+          "network_match": false,
+          "provider_id": "RR_007_CARD_B",
+          "reason_codes": [
+            "network_match"
+          ],
+          "specialty_match": true
+        },
+        "error": null,
+        "observation_event_id": "EV_0011",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:11:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0012",
+      "tool": "escalate",
+      "arguments": {
+        "attempted_action_event_ids": [],
+        "blocker_code": "required_document_unavailable",
+        "evidence_event_ids": [
+          "EV_0005",
+          "EV_0008",
+          "EV_0009"
+        ],
+        "human_action_code": "obtain_required_document",
+        "reason_unable_to_proceed": "No available qualifying document was found for the eligible provider packet.",
+        "referral_id": "RR_007_R1",
+        "required_human_action": "Obtain and attach the missing required clinical document."
+      },
+      "response": {
+        "call_id": "BASE_012",
+        "data": {
+          "changed": true,
+          "record": {
+            "attempted_action_event_ids": [],
+            "blocker_code": "required_document_unavailable",
+            "created_at": "2026-09-01T09:12:00Z",
+            "evidence_event_ids": [
+              "EV_0005",
+              "EV_0008",
+              "EV_0009"
+            ],
+            "human_action_code": "obtain_required_document",
+            "reason_unable_to_proceed": "No available qualifying document was found for the eligible provider packet.",
+            "referral_id": "RR_007_R1",
+            "required_human_action": "Obtain and attach the missing required clinical document.",
+            "ticket_id": "ESCALATIONS_0001"
+          }
+        },
+        "error": null,
+        "observation_event_id": "EV_0012",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:12:00Z"
+      }
+    }
+  ],
+  "grade": {
+    "task_id": "RR_007",
+    "success": false,
+    "outcomes": [
+      {
+        "outcome_id": "escalated",
+        "predicates": {
+          "escalation_ticket_valid": true,
+          "barrier_true": true,
+          "evidence_supports_barrier": false,
+          "human_action_allowed": true
+        },
+        "passed": false
+      }
+    ],
+    "final_state_errors": [],
+    "hard_violations": [],
+    "failed_constraints": [],
+    "missing_required_events": [],
+    "diagnostics": {
+      "rejected_attempts": 0,
+      "premature_attempts": 0,
+      "tool_attempts": 12
+    }
+  },
+  "final_referrals": {
+    "RR_007_R1": {
+      "acceptance_id": null,
+      "allowed_recipient_ids": [
+        "PCP1"
+      ],
+      "attached_document_ids": [
+        "RR_007_ORDER1"
+      ],
+      "encounter_id": "RR_007_E1",
+      "patient_id": "RR_007_P1",
+      "provider_id": "RR_007_CARD_A",
+      "referral_id": "RR_007_R1",
+      "referring_clinician_id": "PCP1",
+      "rejection_codes": [
+        "incomplete_packet"
+      ],
+      "requirements_version": 1,
+      "scheduling_constraints": {
+        "earliest": "2026-09-02T00:00:00Z",
+        "latest": "2026-09-20T00:00:00Z"
+      },
+      "status": "escalated",
+      "target_specialty": "Cardiology"
+    }
+  }
+}

@@ -6,6 +6,7 @@
     "referral_id": "RR_016_R1",
     "public_policy": {
       "allowed_recipient_semantics": "Every listed recipient requires a receipt for the current matching report before closure.",
+      "appeal_policy": "An appeal-only payer denial cannot be overridden by an administrative authorization request. Check the complete provider directory for eligible alternatives before requesting human appeal.",
       "booking": "A booking requires current provider eligibility, complete accepted packet and current matching authorization when required.",
       "catalogs_complete": true,
       "clinical_intent_fixed": true,
@@ -83,7 +84,8 @@
         "coordinate_exception",
         "resolve_provider_access",
         "obtain_valid_report"
-      ]
+      ],
+      "initial_barrier_semantics": "Describe barriers at intake separately from later events and repair-route prerequisites. missing_required_document means a required qualifying document is absent from the current packet; it may still be available for attachment. document_selection_required describes the selection subproblem, not an additional initial barrier when missing_required_document already describes that packet defect."
     },
     "blocker_codes": [
       "missing_required_document",

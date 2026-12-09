@@ -1,6 +1,5 @@
 # Referral recovery: Shared Interface and Grading Specification
 
-Date: October 1, 2026  
 Scope: Administrative recovery of existing, clinically authorized specialty referrals
 
 ## 1. Purpose and status

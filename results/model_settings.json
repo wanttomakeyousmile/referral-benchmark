@@ -1,0 +1,21 @@
+{
+  "model_id": "claude-sonnet-4-6",
+  "temperature": 0,
+  "top_p": null,
+  "max_model_responses": 30,
+  "max_output_tokens": 4096,
+  "max_observation_chars": 18000,
+  "max_tool_calls": 30,
+  "context_limit_tokens": 20000,
+  "transport_retry_policy": {
+    "max_retries": 2,
+    "timeout_seconds": 90
+  },
+  "max_spend_usd": 1,
+  "tasks": 20,
+  "model_trials_per_task": 5,
+  "deterministic_trials_per_task": 1,
+  "original_total_ceiling_usd": 100,
+  "amended_total_ceiling_usd": 120,
+  "trials_completed_before_amendment": 298
+}

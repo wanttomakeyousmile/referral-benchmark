@@ -19,7 +19,7 @@ python3 tasks/make_evaluation_cases.py
 ```
 
 The package includes the environment and independent grader. Structural validation prints its summary; use `--output PATH` to save detailed structural/load checks. `../docs/validation_results.json` records actual fixture
-execution. The JSON schema now includes canonical record fields; Python validation
+execution. The JSON schema includes canonical record fields; Python validation
 also checks records, references and blocker/human-action vocabularies without optional
 dependencies. A full third-party JSON Schema pass is optional and separately reported.
 

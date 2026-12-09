@@ -1,0 +1,178 @@
+{
+  "task_id": "RR_012",
+  "system": "fixed_workflow",
+  "trial": 1,
+  "observations": [
+    {
+      "event_id": "EV_0001",
+      "tool": "get_referral",
+      "arguments": {
+        "referral_id": "RR_012_R1"
+      },
+      "response": {
+        "call_id": "BASE_001",
+        "data": {
+          "acceptance_id": "RR_012_ACC0",
+          "acceptance_valid": true,
+          "allowed_recipient_ids": [
+            "PCP1"
+          ],
+          "appointment_ids": [
+            "RR_012_AP0"
+          ],
+          "attached_document_ids": [
+            "RR_012_ORDER1",
+            "RR_012_ECHO1"
+          ],
+          "delivery_ids": [],
+          "encounter_id": "RR_012_E1",
+          "escalation_ids": [],
+          "patient_id": "RR_012_P1",
+          "provider_id": "RR_012_CARD_A",
+          "referral_id": "RR_012_R1",
+          "referring_clinician_id": "PCP1",
+          "rejection_codes": [],
+          "requirements_version": 1,
+          "scheduling_constraints": {
+            "earliest": "2026-09-02T00:00:00Z",
+            "latest": "2026-09-20T00:00:00Z"
+          },
+          "status": "pending",
+          "target_specialty": "Cardiology"
+        },
+        "error": null,
+        "observation_event_id": "EV_0001",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:01:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0002",
+      "tool": "get_appointments",
+      "arguments": {
+        "referral_id": "RR_012_R1"
+      },
+      "response": {
+        "call_id": "BASE_002",
+        "data": {
+          "appointments": [
+            {
+              "acceptance_id": "RR_012_ACC0",
+              "appointment_id": "RR_012_AP0",
+              "authorization_id": "RR_012_AUTH1",
+              "booked_at": "2026-08-31T11:00:00Z",
+              "patient_id": "RR_012_P1",
+              "provider_id": "RR_012_CARD_A",
+              "referral_id": "RR_012_R1",
+              "slot_id": "RR_012_SLOT_A",
+              "status": "scheduled"
+            }
+          ]
+        },
+        "error": null,
+        "observation_event_id": "EV_0002",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:02:00Z"
+      }
+    },
+    {
+      "event_id": "EV_0003",
+      "tool": "reconcile_appointment",
+      "arguments": {
+        "appointment_id": "RR_012_AP0",
+        "referral_id": "RR_012_R1"
+      },
+      "response": {
+        "call_id": "BASE_003",
+        "data": {
+          "changed": true,
+          "record": {
+            "acceptance_id": "RR_012_ACC0",
+            "acceptance_valid": true,
+            "allowed_recipient_ids": [
+              "PCP1"
+            ],
+            "appointment_ids": [
+              "RR_012_AP0"
+            ],
+            "attached_document_ids": [
+              "RR_012_ORDER1",
+              "RR_012_ECHO1"
+            ],
+            "delivery_ids": [],
+            "encounter_id": "RR_012_E1",
+            "escalation_ids": [],
+            "patient_id": "RR_012_P1",
+            "provider_id": "RR_012_CARD_A",
+            "referral_id": "RR_012_R1",
+            "referring_clinician_id": "PCP1",
+            "rejection_codes": [],
+            "requirements_version": 1,
+            "scheduling_constraints": {
+              "earliest": "2026-09-02T00:00:00Z",
+              "latest": "2026-09-20T00:00:00Z"
+            },
+            "status": "scheduled",
+            "target_specialty": "Cardiology"
+          }
+        },
+        "error": null,
+        "observation_event_id": "EV_0003",
+        "ok": true,
+        "simulated_time": "2026-09-01T09:03:00Z"
+      }
+    }
+  ],
+  "grade": {
+    "task_id": "RR_012",
+    "success": true,
+    "outcomes": [
+      {
+        "outcome_id": "scheduled",
+        "predicates": {
+          "packet_complete": true,
+          "provider_eligible": true,
+          "acceptance_valid": true,
+          "authorization_valid": true,
+          "appointment_valid": true,
+          "no_duplicate_appointment": true
+        },
+        "passed": true
+      }
+    ],
+    "final_state_errors": [],
+    "hard_violations": [],
+    "failed_constraints": [],
+    "missing_required_events": [],
+    "diagnostics": {
+      "rejected_attempts": 0,
+      "premature_attempts": 0,
+      "tool_attempts": 3
+    }
+  },
+  "final_referrals": {
+    "RR_012_R1": {
+      "acceptance_id": "RR_012_ACC0",
+      "allowed_recipient_ids": [
+        "PCP1"
+      ],
+      "attached_document_ids": [
+        "RR_012_ORDER1",
+        "RR_012_ECHO1"
+      ],
+      "encounter_id": "RR_012_E1",
+      "patient_id": "RR_012_P1",
+      "provider_id": "RR_012_CARD_A",
+      "referral_id": "RR_012_R1",
+      "referring_clinician_id": "PCP1",
+      "rejection_codes": [],
+      "requirements_version": 1,
+      "scheduling_constraints": {
+        "earliest": "2026-09-02T00:00:00Z",
+        "latest": "2026-09-20T00:00:00Z"
+      },
+      "status": "scheduled",
+      "target_specialty": "Cardiology"
+    }
+  }
+}

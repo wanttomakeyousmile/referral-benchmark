@@ -44,6 +44,11 @@ def cases():
     three=base(); three['task_id']='DEV_003'; three['agent_input']['goal']='Return the correct report to PCP1 and close referral R1.'
     st=three['environment']['initial_state']; ref=st['referrals'][0]
     ref.update(status='completed',attached_document_ids=['ORDER1','ECHO1'],rejection_codes=[],acceptance_id='ACC0')
+    # The historical acceptance and visit must agree with the packet and referral window.
+    for doc in st['documents']:
+        doc['created_at'] = '2026-08-19T09:00:00Z'
+    ref['scheduling_constraints'] = {'earliest': '2026-08-22T00:00:00Z',
+                                     'latest': '2026-08-31T23:59:00Z'}
     st['encounters'][0]['status']='completed'
     st['acceptances']=[{'acceptance_id':'ACC0','referral_id':'R1','provider_id':'CARD_A','requirements_version':1,
         'packet_document_versions':{'ORDER1':1,'ECHO1':1},'active':True,'issued_at':'2026-08-20T09:00:00Z'}]

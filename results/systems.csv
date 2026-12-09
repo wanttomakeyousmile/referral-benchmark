@@ -1,0 +1,6 @@
+system,runs,terminal_status_matches,independent_successes,reports_emitted,valid_reports,invalid_reports,missing_reports,correct_status_claims,exact_blocker_matches,tickets,sufficient_evidence,strict_citations
+full_agent,100,85,85,90,90,0,10,85,31,25,25,25
+verification_only,100,75,75,84,84,0,16,80,50,25,25,25
+react,100,90,90,100,100,0,0,95,43,25,25,22
+fixed_workflow,20,14,13,20,20,0,0,20,0,1,0,1
+do_nothing,20,0,0,0,0,0,20,0,,0,0,0

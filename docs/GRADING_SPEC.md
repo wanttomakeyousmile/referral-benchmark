@@ -73,8 +73,8 @@ Scope and limits:
 See [ESCALATION_EVIDENCE_CONTRACT.md](ESCALATION_EVIDENCE_CONTRACT.md). The same barrier/read/action table is exposed in every evaluation task under `public_policy.escalation_evidence_contract`. Ordinary blocker codes are not automatically terminal handoff reasons. Grading behavior is unchanged.
 
 
-## Required-event audit status
+## Required events
 
 RR_016/RR_018 now apply their event after slot discovery or before booking, whichever occurs first, once per event. Their separate required-event gate is removed; valid final outcomes, consistency and action history still determine success. Event occurrences remain in trusted logs and runtime records.
 
-RR_003 retains its existing event gate. RR_019/RR_020 retain their event requirements and post-change evidence checks. These rules describe implemented behavior; verification does not establish exhaustive path coverage. See [Timing and scenario rules](TIMING_AND_SCENARIO_RULES.md) and the [verification report](GRADER_VERIFICATION_REPORT.md).
+RR_003 retains its existing event gate. RR_019/RR_020 retain their event requirements and post-change evidence checks. These rules describe implemented behavior; verification does not establish exhaustive path coverage. See [Timing and scenario rules](TIMING_AND_SCENARIO_RULES.md).
